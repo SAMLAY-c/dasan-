@@ -1,0 +1,9 @@
+# 计量文件夹
+.DS_Store
+计量/录音/原稿子/
+*.log
+*.tmp
+*.bak
+*~
+.vscode/
+.idea/
